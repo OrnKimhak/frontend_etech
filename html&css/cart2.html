@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .container{
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .container .cart{
+        width: 300px;
+        height: 500px;
+        box-shadow: 0 0 10px rgba(0, 1, 1, 1.2);
+        position: relative;
+
+    }
+    .container .cart .image{
+        width: 100%;
+        height: 40%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .container .cart .image img{
+        width: 50%;
+        height: 80%;
+        object-fit: cover;
+        border-radius: 100%;
+        box-shadow: 0 0 10px rgba(0, 1, 1, 1.2);
+    }
+    .container .cart .contain{
+        height: 60%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 10px;
+        gap: 5px;
+    }
+    .container .cart .contain .btn-check{
+        display: flex;
+        gap: 10px;
+     }
+     .container .cart .contain .btn-check button{
+        font-size: 12px;
+        padding: 7px 12px;
+
+        border: 0.5px solid rgba(0, 0, 255, 0.288);
+        border-radius: 15px;
+     }
+     .container .price{
+        color: red;
+        position: absolute;
+        top: 10px;
+        right: 10px;
+     }
+</style>
+<body>
+    <div class="container">
+        <div class="cart">
+            <div class="image">
+                <img src="https://i.pinimg.com/736x/ba/91/4f/ba914f37146c1942da0e95f9385bda7b.jpg" alt="">
+            </div>
+            <div class="contain">
+                <h1>Jonathan</h1>
+                <p>IT SUPPORT</p>
+                <div class="detail" style="color: blue; display: flex; align-items: center; justify-content: center; gap: 5px;">
+                    <i class="fa-regular fa-house"></i>
+                    <span>Details</span>
+                </div>
+
+                <div class="btn-check">
+                    <button type="button">UI</button>
+                    <button type="button">UX</button>
+                    <button type="button">PHOTOSHOP</button>
+                    <button type="button" style="background-color: rgba(0, 0, 255, 0.288);">+4</button>
+                </div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos  ducimus id. Repellat, odio optio ipsum hic tempora vitae debitis quos amet!</p>
+                <hr width="50%">
+                <h2>VIEW PROFILE</h2>
+            </div>
+            <div class="price">
+                <p>$5000</p>
+    </div>
+        </div>
+    </div>   
+    
+</body>
+</html>

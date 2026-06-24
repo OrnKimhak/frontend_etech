@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form</title>
+</head>
+<style>
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-color: #f0f0f0;
+    }
+    .container{
+        width: 600px;
+        height: 400px;
+        background-color: #fff;
+        box-shadow: 0 0 10px rgba(0, 0,0,0.1);
+        display: flex;
+        justify-content: space-between;
+    }
+    .container .image-content{
+        width: 50%;
+        height: 100%;
+        background-image: url('https://i.pinimg.com/736x/ee/d0/7d/eed07dd96af9752173ef85d1ef151691.jpg');
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .container .image-content p{
+        font-size: 34px;
+        color: hotpink;
+        font-weight: bold;
+    }
+    .container .form-content{
+        width: 50%;
+        height: 100%;
+        padding: 10px 20px; 
+    }
+    .container .form-content h1{
+        font-size: 28px;
+        color: #333;
+        margin-bottom: 20px;
+    }
+    .container .form-content p{
+        font-size: 14px;
+        color: #666;
+        margin-bottom: 20px;
+    }
+    .container .form-content label{
+        font-size: 18px;
+        color: #33333358;
+        display: block;
+        margin-bottom: 5px;
+    }
+    .container .form-content input{
+        width: 90%;
+        padding: 8px ;
+        margin-bottom: 20px;
+        border-radius: 5px;
+        border: 1px solid #333;
+    }
+
+</style>
+<body>
+    <div class="container">
+        <div class="image-content">
+            <p>Welcome back</p>
+        </div>
+        <div class="form-content">
+            <form action="">
+                <h1>Login</h1>
+                <p>Welcome back! Please Login to your account</p>
+                <label for="">username</label>
+                <input type="text" name="" id="" placeholder="UserName@gmail.com"><br>
+                <label for="">password</label>
+                <input type="password" name="" id="" placeholder="input password...">
+                <div class="remember-forgetps" style="display: flex; justify-content: space-between; align-items: center; background-color: aqua;">
+                    <div class="remember" style="display: flex; align-items: center;justify-content: center; background-color: pink;">
+                        <input type="checkbox" name="" id="">
+                        <p style="font-size: 12;">Remember</p>
+                    </div>
+                    <a href="#" style="font-size: 14px;">Forget Password</a>
+                </div>
+                <button type="submit" style="width: 100%; padding: 10px; background-color: hotpink; color: #fff; border: none; border-radius: 5px;">Login</button>
+                <div class="new-user">
+                    <p>Don't have account <a href="">sign up</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

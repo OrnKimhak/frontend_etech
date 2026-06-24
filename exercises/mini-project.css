@@ -1,0 +1,181 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    background-image: url("https://i.pinimg.com/webp87/1200x/23/04/ea/2304ea9bad8d4655a52b94ccf357bdeb.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/* Design for navbar */
+.nav-bar{
+    margin: auto;
+    width: 90%;
+    height: 50px;
+    /* background-color: pink; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-bar .logo{
+    width: 15%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.nav-bar .logo h1{
+    color: red;
+    font-family: 'Times New Roman', Times, serif;
+}
+.nav-bar .nav-items{
+    width: 50%;
+}
+.nav-bar .nav-items ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style-type: none;
+}
+.nav-bar .nav-items ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+}
+.nav-bar .search-box{
+    width: 35%;
+    position: relative;
+}
+.nav-bar .search-box input{
+    width: 100%;
+    /* height: 30px; */
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+.nav-bar .search-box button{
+    position: absolute;
+    width: 100px;
+    right: 0;
+    top: 0;
+    height: 100%;
+    background-color: orangered;
+    color: white;
+    border: none;
+    border-radius: 0 8px 8px 0;
+}
+
+/* End oy nav-bar */
+
+/* Design main contect */
+.main-content{
+    width: 90%;
+    margin: auto;
+    margin-top: 150px;
+    /* background-color: goldenrod; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.main-content .description{
+    width: 50%;
+    /* background-color: pink; */
+    /* line-height: 50px; */
+}
+.main-content .description h1{
+    font-size: 60px;
+    color: red;
+}
+.main-content .description p{
+    font-size: 16px;
+    color: whitesmoke;
+}
+.main-content .description .btn-join-us{
+    padding: 10px 30px;
+    background-color: orangered;
+    border-radius: 8px;
+    border: none;
+    color: whitesmoke;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.main-content .description .btn-join-us:hover{
+    background-color: whitesmoke;
+    border: 1px solid orangered;
+    cursor: pointer;
+    color: orangered;
+}
+.main-content .login-form{
+    width: 25%;
+    background-color: rgba(32, 144, 69, 0.468);
+    /* border: 1px solid orangered; */
+    border-radius: 8px;
+    padding: 20px;
+    
+}
+.main-content .login-form .form-login{
+    /* width: 70%; */
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+}
+.main-content .login-form .form-login h1{
+    color: white;
+    margin-bottom: 10px;
+}
+.main-content .login-form .form-login input{
+    width: 100%;
+    padding: 15px;
+    /* margin: 5px 0; */
+    border: 1px solid orangered;
+    border-radius: 8px;
+    outline: none;
+    padding-left: 10px;
+    background-color: transparent;
+    color: white;
+}
+.main-content .login-form .form-login input::placeholder{
+    color: whitesmoke;
+}
+.main-content .login-form .form-login button{
+    width: 100%;
+    padding: 10px;
+    background-color: orangered;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+    color: whitesmoke;
+}
+.main-content .login-form .form-login button:hover{
+    cursor: pointer;
+    background-color: whitesmoke;
+    border: 1px solid orangered;
+    color: orangered;
+}
+.main-content .login-form .form-login p{
+    color: whitesmoke;
+    font-size: 16px;
+    margin-top: 10px;
+}
+.main-content .login-form .form-login a{
+    text-decoration: none;
+    color: orangered;
+}
+.main-content .login-form .form-login .login-icons{
+    width: 40%;
+    display: flex;
+    /* margin-top: 5px; */
+    justify-content: space-between;
+    align-items: center;
+}
+.main-content .login-form .form-login .login-icons i{
+    color: red;
+    font-size: 20px;
+}
+
+/* End of main content */
